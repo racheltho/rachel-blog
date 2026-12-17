@@ -1,0 +1,32 @@
+---
+title: "Update: I've returned to fast.ai"
+date: "2026-10-20"
+image: "/posts/2026-10-20-update/aai-fai.jpg"
+description: "A career update, and where to find my recent writing on AI, education, coding, &amp; science"
+author: "Rachel Thomas"
+categories: [machine learning]
+toc: true
+---
+
+I started this blog a few years ago when I began my journey studying immunology, to have a place to write about what I was learning and about applications of AI to the field. My studies were a success: I completed a Masters in Microbiology-Immunology, explored interesting applications, and met some awesome people along the way.
+
+At the end of last year, I decided to return to my origins and re-joined fast.ai, which had grown into Answer.AI while I was away. Why now? AI is an increasingly hated field, and for good reason. I wrote about my decision:
+
+> There are tons of false and over-hyped claims about what AI can do, but underneath those, it is a genuinely useful technology. I want to use AI in ways that don’t degrade my own critical thinking skills and that don’t pretend that resources are unlimited.
+>
+> The biggest companies have made their vision for the technology seem like the only option. It isn’t. OpenAI, Anthropic, Google, and xAI don’t own AI. Their values and decisions aren’t the only version of what AI technology can be.
+>
+> I understand why many people are anti-AI. My new job is rooted in the same objections. I returned to the field because I want to figure out how to use AI in ways that protect human creativity, autonomy, and problem-solving.
+
+You can read my [full essay here](https://www.fast.ai/posts/2026-08-18-returning-to-AI/).
+
+I am excited to continue exploring how to design AI tools that better encourage human understanding and human autonomy, particularly in the area of education. I have written several essays in the last year, posted at fast.ai and answer.ai, about how AI intersects with education, coding, and science:
+
+- [Breaking the Spell of Vibe Coding](https://www.fast.ai/posts/2026-01-28-dark-flow/)
+- [Stop Saying Boredom is Good for Kids](https://www.fast.ai/posts/2025-12-03-boredom/)
+- [I Don’t Want a Learning Dashboard for My Child](https://www.fast.ai/posts/2026-02-17-education/)
+- [Risks and Limitations of AI in the Life Sciences](https://www.answer.ai/posts/2026-03-17-risks-life-sciences/)
+- [My friends all hate AI; I just joined an AI startup](https://www.fast.ai/posts/2026-08-18-returning-to-AI/)
+
+Going forward, you can find me at [fast.ai](https://www.fast.ai/), [answer.ai](https://www.answer.ai/), on [twitter](https://x.com/math_rachel), and on [LinkedIn](https://www.linkedin.com/in/rachel-thomas-942a7923/).
+

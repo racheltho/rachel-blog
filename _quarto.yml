@@ -15,6 +15,12 @@ website:
     creator: "@math_rachel"
     site: "@math_rachel"
     description: "AI, science, education, & ethics"
+  announcement:
+    content: "I've moved! Find my latest writing at [fast.ai](https://fast.ai)."
+    type: info 
+    icon: info-circle
+    dismissable: false
+    position: below-navbar
   margin-header: subscribe.html
   body-footer: "<br><br><i>I look forward to reading your responses. Create a free GitHub account to comment below.</i>"
   comments:

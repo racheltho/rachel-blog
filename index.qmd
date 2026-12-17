@@ -1,5 +1,5 @@
 ---
-title: "AI, science, education, & ethics"
+pagetitle: "AI, science, education, & ethics"
 listing:
   contents: posts
   sort: "date desc"
